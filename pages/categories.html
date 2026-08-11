@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuizMaster | Categories</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/navbar.css">
+    <link rel="stylesheet" href="../css/footer.css">
+    <link rel="stylesheet" href="../css/home.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="../index.html" class="logo"><i class="fa-solid fa-graduation-cap"></i> Quiz<span>Master</span></a>
+            <nav class="nav-links">
+                <a href="../index.html">Home</a>
+                <a href="categories.html" class="active">Categories</a>
+                <a href="leaderboard.html">Leaderboard</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container section">
+        <h2 class="section-title">Explore <span>Quiz Categories</span></h2>
+        <div class="search-bar-wrapper">
+            <input type="text" id="category-search" class="form-control" placeholder="Search categories (e.g. Physics, History)...">
+        </div>
+        <div class="categories-grid" id="categories-grid-container" style="margin-top: 2rem;">
+            <!-- Category cards rendered dynamically via JS -->
+        </div>
+    </main>
+
+    <script src="../js/utils.js"></script>
+    <script src="../js/theme.js"></script>
+    <script src="../js/questions.js"></script>
+    <script src="../js/app.js"></script>
+</body>
+</html>

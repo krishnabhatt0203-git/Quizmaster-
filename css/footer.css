@@ -1,0 +1,18 @@
+.footer {
+    border-top: 1px solid var(--border-color);
+    padding: 2rem 0;
+    margin-top: 4rem;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: var(--text-secondary);
+}
+
+.socials a {
+    color: var(--text-secondary);
+    margin-left: 1rem;
+    font-size: 1.2rem;
+}
